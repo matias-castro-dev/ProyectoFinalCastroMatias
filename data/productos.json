@@ -1,0 +1,14 @@
+{
+    "productos": [
+        { "id": 1, "nombre": "Remera", "precio": 5000, "stock": 10 },
+        { "id": 2, "nombre": "Pantalon", "precio": 12000, "stock": 5 },
+        { "id": 3, "nombre": "Zapatillas", "precio": 25000, "stock": 3 },
+        { "id": 4, "nombre": "Gorra", "precio": 3000, "stock": 8 },
+        { "id": 5, "nombre": "Medias", "precio": 1500, "stock": 20 }
+    ],
+    "cupones": [
+        { "codigo": "DESCUENTO10", "descuento": 10 },
+        { "codigo": "PROMO20", "descuento": 20 },
+        { "codigo": "VERANO15", "descuento": 15 }
+    ]
+}
